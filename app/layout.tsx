@@ -5,7 +5,7 @@ import Nav from "@/components/Nav";
 import ScrollProgress from "@/components/ScrollProgress";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://chaitanyatripathi.vercel.app"),
+  metadataBase: new URL("https://chaitanyatripathi.me"),
   title: "Chaitanya Tripathi · Builder & Researcher",
   description:
     "CS + Entrepreneurship at Ashoka University. Building systems that run in production (admissions intelligence, food-safety pipelines, restaurant analytics) and studying computational holography on the side.",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "Chaitanya Tripathi · Builder & Researcher",
     description:
       "Production-scale ML systems and computational-holography research. CollegeOS, FoodSafe India, Meza, HoloForge.",
-    url: "https://chaitanyatripathi.vercel.app",
+    url: "https://chaitanyatripathi.me",
     siteName: "Chaitanya Tripathi",
   },
 };
