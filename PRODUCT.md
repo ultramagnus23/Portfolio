@@ -1,7 +1,7 @@
 # PRODUCT.md — SIGNAL v2 Portfolio
 
 ## What this is
-Personal portfolio of Chaitanya Tripathi (ctport2026.vercel.app). A scroll-driven,
+Personal portfolio of Chaitanya Tripathi (chaitanyatripathi.me). A scroll-driven,
 five-chapter narrative site whose organizing metaphor is *signal in noise*: a
 holographic wavefront resolves out of static as you scroll, mirroring his research
 (computational holography) and his builder thesis (making messy systems legible).
