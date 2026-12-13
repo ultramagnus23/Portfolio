@@ -8,6 +8,7 @@ export const education = {
   coursework: [
     "Discrete Mathematics",
     "Data Structures & Algorithms",
+    "Probability & Statistics",
     "Introduction to Computer Science",
     "Microeconomics",
     "Foundations of Entrepreneurship",

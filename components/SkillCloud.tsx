@@ -37,7 +37,8 @@ const LEVEL_WIDTH: Record<string, string> = {
 
 const CASE_STUDY_TITLE: Record<string, string> = {
   "collegeos":      "CollegeOS",
-  "meza":           "Meza",
+  "apex-f1":        "Apex F1",
+  "holo-agent":     "HoloAgent",
   "foodsafe-india": "FoodSafe India",
   "holoforge":      "HoloForge",
   "orenth":         "Orenth",

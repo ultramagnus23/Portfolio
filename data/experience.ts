@@ -1,10 +1,31 @@
 export const experience = [
   {
+    role: "Founder's Office Intern",
+    org: "Bharosa (by Bachat Saathi)",
+    period: "Dec 2026 – Present",
+    location: "Internship",
+    detail: "Working with the founder's office on an app that helps first-time earners understand mutual funds before they invest."
+  },
+  {
+    role: "Chief Technology Officer",
+    org: "Ministry of Academic Affairs",
+    period: "Sep 2026 – Present",
+    location: "Ashoka University",
+    detail: "Built and launched the Ministry's website: searchable resources, events, office hours and department representatives."
+  },
+  {
     role: "Product Strategy Manager",
     org: "Techmin",
-    period: "2026 – Present",
+    period: "Sep 2026 – Present",
     location: "Ashoka University",
     detail: "Shaping product strategy and roadmap decisions for Techmin."
+  },
+  {
+    role: "Teaching Assistant",
+    org: "Lodha Genius Programme",
+    period: "May – Jun 2026",
+    location: "Ashoka University",
+    detail: "Assisted the Design Thinking and Archives Management courses for grades 9 to 11, and handled programme logistics."
   },
   {
     role: "Marketing Intern",
