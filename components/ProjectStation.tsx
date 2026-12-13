@@ -1,6 +1,5 @@
 "use client";
 
-import type { ComponentType } from "react";
 import { motion, useMotionValue } from "framer-motion";
 import Link from "next/link";
 import type { Project } from "@/data/projects";
@@ -8,24 +7,12 @@ import { useSceneStore } from "@/lib/scrollStore";
 import ScrambleText from "@/components/ScrambleText";
 import Magnetic from "@/components/Magnetic";
 import MetricValue from "@/components/MetricValue";
-import CollegeOSScene from "@/components/scenes/CollegeOSScene";
-import MezaScene from "@/components/scenes/MezaScene";
-import FoodSafeScene from "@/components/scenes/FoodSafeScene";
 
 const STATUS_LABEL: Record<string, string> = {
   live: "Live",
   "in-progress": "In progress",
   done: "Done",
   planned: "Planned",
-};
-
-// Flagship projects get a bespoke, animated device scene instead of the
-// generic checklist treatment — this is where "no cards" becomes "the
-// project comes alive."
-const SCENES: Record<string, ComponentType<{ accent: string }>> = {
-  collegeos: CollegeOSScene,
-  meza: MezaScene,
-  "foodsafe-india": FoodSafeScene,
 };
 
 /**
@@ -35,7 +22,6 @@ const SCENES: Record<string, ComponentType<{ accent: string }>> = {
  */
 export default function ProjectStation({ project, index }: { project: Project; index: number }) {
   const accent = project.accent;
-  const Scene = SCENES[project.slug];
   const rotateX = useMotionValue(0);
   const rotateY = useMotionValue(0);
 
@@ -53,7 +39,7 @@ export default function ProjectStation({ project, index }: { project: Project; i
 
   return (
     <motion.article
-      className="relative py-20 md:py-28 border-b border-white/5 last:border-b-0"
+      className="relative py-12 md:py-16 first:pt-0 border-b border-white/5 last:border-b-0"
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
@@ -105,14 +91,8 @@ export default function ProjectStation({ project, index }: { project: Project; i
         <p className="font-body italic text-[#999] text-lg mb-6 max-w-xl">{project.tagline}</p>
         <p className="text-white/70 font-body leading-relaxed max-w-2xl mb-10">{project.description}</p>
 
-        {Scene && (
-          <div className="max-w-2xl mb-10">
-            <Scene accent={accent} />
-          </div>
-        )}
-
         <div className="flex flex-wrap gap-x-10 gap-y-5 mb-10">
-          {project.metrics.map((m) => (
+          {project.metrics.slice(0, 3).map((m) => (
             <div key={m.label}>
               <div className="font-display font-bold text-2xl" style={{ color: accent }}>
                 <MetricValue value={m.value} />
@@ -123,26 +103,6 @@ export default function ProjectStation({ project, index }: { project: Project; i
             </div>
           ))}
         </div>
-
-        <ul className="space-y-2 mb-10 max-w-xl">
-          {project.built.slice(0, 3).map((b, i) => (
-            <motion.li
-              key={b}
-              className="flex gap-3 text-[#999] font-body text-sm leading-relaxed"
-              initial={{ opacity: 0, x: -8 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.4 }}
-              transition={{ delay: i * 0.08, duration: 0.4 }}
-            >
-              <span className="shrink-0" style={{ color: accent }}>
-                ✓
-              </span>
-              {b}
-            </motion.li>
-          ))}
-        </ul>
-
-        <p className="font-mono text-[11px] text-[#666] mb-10">{project.stack.join(" · ")}</p>
 
         <div className="flex flex-wrap items-center gap-6">
           {project.hasCaseStudy && (

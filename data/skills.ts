@@ -12,26 +12,20 @@ export const skills: Record<string, Skill[]> = {
     {
       name: "Python",
       level: "strong",
-      usedInSlugs: ["foodsafe-india", "holoforge"],
+      usedInSlugs: ["foodsafe-india", "holoforge", "apex-f1", "holo-agent"],
       what: "Data pipelines (FoodSafe), wave-optics simulation (HoloForge), ML model training.",
     },
     {
       name: "TypeScript",
       level: "strong",
-      usedInSlugs: ["collegeos", "meza"],
-      what: "Primary language across all current product work: CollegeOS and Meza front-end and API.",
+      usedInSlugs: ["collegeos", "foodsafe-india"],
+      what: "Main language for product front-ends and APIs.",
     },
     {
       name: "JavaScript",
       level: "strong",
       usedInSlugs: [],
       what: "Earlier projects and glue code. TypeScript is the default now.",
-    },
-    {
-      name: "Java",
-      level: "learning",
-      usedInSlugs: [],
-      what: "Learning through coursework. Not yet used in shipped projects.",
     },
     {
       name: "HTML",
@@ -62,7 +56,7 @@ export const skills: Record<string, Skill[]> = {
     {
       name: "Node.js",
       level: "strong",
-      usedInSlugs: ["collegeos", "meza"],
+      usedInSlugs: ["collegeos"],
       what: "API server for CollegeOS (chancing service, recommendation engine) and Meza.",
     },
     {
@@ -88,7 +82,7 @@ export const skills: Record<string, Skill[]> = {
     {
       name: "PostgreSQL",
       level: "strong",
-      usedInSlugs: ["collegeos", "meza", "foodsafe-india"],
+      usedInSlugs: ["collegeos", "foodsafe-india"],
       what: "Primary database across all current projects. Complex schemas, joins, window functions.",
     },
     {
@@ -114,7 +108,7 @@ export const skills: Record<string, Skill[]> = {
     {
       name: "scikit-learn",
       level: "learning",
-      usedInSlugs: ["foodsafe-india", "holoforge"],
+      usedInSlugs: ["foodsafe-india", "holoforge", "apex-f1", "holo-agent"],
       what: "Random Forest district-risk model (FoodSafe), metrics pipeline (HoloForge).",
     },
     {
@@ -170,8 +164,8 @@ export const skills: Record<string, Skill[]> = {
     {
       name: "REST APIs",
       level: "strong",
-      usedInSlugs: ["collegeos", "meza", "foodsafe-india"],
-      what: "Designed and shipped APIs for all three current projects.",
+      usedInSlugs: ["collegeos", "foodsafe-india"],
+      what: "Designed and shipped APIs for CollegeOS and FoodSafe India.",
     },
     {
       name: "OAuth",
@@ -182,7 +176,7 @@ export const skills: Record<string, Skill[]> = {
     {
       name: "System design",
       level: "learning",
-      usedInSlugs: ["collegeos", "meza"],
+      usedInSlugs: ["collegeos"],
       what: "Canonical schema design, service decomposition, multi-source deduplication.",
     },
   ],

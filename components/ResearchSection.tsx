@@ -2,12 +2,9 @@
 
 import { motion } from "framer-motion";
 import { research } from "@/data/research";
-import HoloForgeScene from "@/components/scenes/HoloForgeScene";
-
-const HOLOFORGE_ACCENT = "#5BC8FF";
 
 function barColor(v: number) {
-  // green when perception survives, amber mid, red at the cliff
+  // green when similarity stays high, amber mid, red when it is lost
   if (v >= 0.6) return "#00FF94";
   if (v >= 0.2) return "#BA7517";
   return "#FF4D4D";
@@ -52,16 +49,6 @@ export default function ResearchSection() {
           {research.premise}
         </motion.p>
 
-        <motion.div
-          className="max-w-2xl mt-12"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ delay: 0.3, duration: 0.5 }}
-        >
-          <HoloForgeScene accent={HOLOFORGE_ACCENT} />
-        </motion.div>
-
         <div className="grid md:grid-cols-2 gap-12 mt-16">
           {/* methods */}
           <div>
@@ -103,7 +90,7 @@ export default function ResearchSection() {
           {/* findings — real metrics as bars */}
           <div>
             <p className="font-mono text-[11px] uppercase tracking-wider text-[#666] mb-5">
-              Where perception survives degradation <span className="text-[#444]">(SSIM)</span>
+              What survives degradation <span className="text-[#444]">(SSIM)</span>
             </p>
             <div className="space-y-4">
               {research.findings.map((f, i) => (
@@ -150,7 +137,7 @@ export default function ResearchSection() {
           <div className="border border-white/10 bg-white/[0.02] p-6 md:p-8">
             <div className="flex items-center gap-2 mb-3">
               <span className="w-2 h-2 rounded-full bg-signal animate-pulse" />
-              <span className="font-mono text-[11px] uppercase tracking-wider text-signal">Part 1 · published</span>
+              <span className="font-mono text-[11px] uppercase tracking-wider text-signal">Part 1 · preprint</span>
             </div>
             <p className="font-body text-white mb-2">{research.part1.title}</p>
             <p className="text-[#aaa] font-body leading-relaxed">{research.part1.finding}</p>
