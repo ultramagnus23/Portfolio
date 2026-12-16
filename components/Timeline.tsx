@@ -16,7 +16,7 @@ const timelineItems = [
   },
   {
     year: "2022",
-    event: "CollegeApp. Built for seniors. 6,000 users showed up without being invited.",
+    event: "CollegeApp. Built for seniors. Students showed up without being invited.",
   },
   {
     year: "2023",
@@ -32,7 +32,11 @@ const timelineItems = [
   },
   {
     year: "2025",
-    event: "Ashoka University. CS. Year one. CollegeOS. Meza. Building in public.",
+    event: "Ashoka University. CS and Entrepreneurship. CollegeOS and FoodSafe India.",
+  },
+  {
+    year: "2026",
+    event: "HoloForge preprint. Apex F1 and HoloAgent. Cornell EMC² global top 6. Techmin and Academic Affairs roles.",
   },
 ];
 

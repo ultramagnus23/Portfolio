@@ -17,7 +17,8 @@ const ROOT = 57; // MIDI A3
 const CORPUS = [
   "Chaitanya Tripathi builder researcher Ashoka University",
   "CollegeOS admissions black box opening pgvector recommendation chancing",
-  "Meza room telling something reads occupancy environment revenue",
+  "Apex F1 telemetry lap claim stable enough to believe",
+  "HoloAgent every number traces to a tool call",
   "FoodSafe data buried PDFs pipeline risk propagation fraud",
   "HoloForge hologram degrade worse measure perception phase",
   "Music Morph control mix hands gesture webcam Web Audio",
@@ -25,10 +26,10 @@ const CORPUS = [
   "The Global distributor storefront catalogue enquiry",
   "Dash one person one login checklist KPI finance vault",
   "Airthra mining sky fueling earth sulfur fertiliser",
-  "CollegeApp six thousand users showed up zero marketing",
+  "CollegeApp students showed up zero marketing",
   "Klein B water flea fern lake eutrophication sixty days",
   "Orenth GPS people not places WiFi triangulation",
-  "signal noise admissions POS export nanometre wavefront nineteen",
+  "signal noise admissions telemetry food data nanometre wavefront",
 ].join(" ");
 
 function hashWord(word: string): number {

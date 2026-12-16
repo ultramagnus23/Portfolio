@@ -5,18 +5,18 @@ import Nav from "@/components/Nav";
 import ScrollProgress from "@/components/ScrollProgress";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://chaitanyatripathi.vercel.app"),
+  metadataBase: new URL("https://chaitanyatripathi.me"),
   title: "Chaitanya Tripathi · Builder & Researcher",
   description:
-    "CS + Entrepreneurship at Ashoka University. Building systems that run in production (admissions intelligence, food-safety pipelines, restaurant analytics) and studying computational holography on the side.",
+    "CS and Entrepreneurship at Ashoka University. Systems that turn messy public data into results someone can check, and research in computational holography.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Chaitanya Tripathi · Builder & Researcher",
     description:
-      "Production-scale ML systems and computational-holography research. CollegeOS, FoodSafe India, Meza, HoloForge.",
-    url: "https://chaitanyatripathi.vercel.app",
+      "Apex F1, FoodSafe India, CollegeOS, HoloAgent and HoloForge.",
+    url: "https://chaitanyatripathi.me",
     siteName: "Chaitanya Tripathi",
   },
 };
